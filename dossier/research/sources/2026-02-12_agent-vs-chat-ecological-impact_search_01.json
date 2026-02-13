@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "Ecological impact of AI agents vs chat - electricity and water",
+  "queries": [
+    {
+      "query": "AI model inference electricity consumption kWh per token GPT-4 Claude energy usage 2024 2025",
+      "tool": "perplexity_search",
+      "key_findings": {
+        "gpt4o_per_query": "0.3 Wh per standard query (500 output tokens)",
+        "gpt4o_long_context": "2.4 Wh for 10k input + 500 output; 40 Wh for 100k input tokens",
+        "gpt5_per_query": "18.9 Wh average (medium prompt), up to 8x more than GPT-4o",
+        "gpt4o_per_token": "~0.0006 Wh per token (inferred)",
+        "chatgpt_annual": "17.23 billion kWh/year (2025, 912 billion queries)",
+        "per_query_kwh": "~0.019 kWh per query or ~0.000038 kWh/token",
+        "datacenter_share": "0.3% of US electricity in 2024, potentially 4.6-9.1% by 2030"
+      },
+      "sources": [
+        "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use",
+        "https://www.bestbrokers.com/forex-brokers/ais-power-demand-calculating-chatgpts-electricity-consumption-for-handling-over-78-billion-user-queries-every-year/",
+        "https://toolpod.dev/blog/ai-energy-consumption-environmental-impact",
+        "https://www.ecoflow.com/us/blog/ai-prompt-electricity-use",
+        "https://hannahritchie.substack.com/p/carbon-footprint-chatgpt"
+      ]
+    },
+    {
+      "query": "AI inference water consumption data center cooling water usage per query GPT Claude 2024 2025",
+      "tool": "perplexity_search",
+      "key_findings": {
+        "water_per_kwh": "1.9-2 liters per kWh (WUE industry average)",
+        "datacenter_daily": "300,000 gallons/day typical; up to 5 million gallons/day for large facilities",
+        "google_iowa": "2.7 million gallons/day in 2024",
+        "per_query_estimate": "0.001-0.03 mL/query (~1-30 microliters) - inferred",
+        "us_projection": "Could match 10 million Americans' annual water use with AI growth",
+        "cooling_reduction": "Closed-loop or immersion cooling cuts freshwater by up to 70%"
+      },
+      "sources": [
+        "https://undark.org/2025/12/16/ai-data-centers-water/",
+        "https://www.brookings.edu/articles/ai-data-centers-and-water/",
+        "https://e360.yale.edu/digest/data-centers-emissions",
+        "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
+        "https://onlinelearningconsortium.org/olc-insights/2025/12/the-real-environmental-footprint-of-generative-ai/",
+        "https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117",
+        "https://www.eesi.org/articles/view/data-centers-and-water-consumption"
+      ]
+    },
+    {
+      "query": "AI agent agentic workflow energy consumption vs single chat query carbon emissions comparison 2024 2025",
+      "tool": "perplexity_search",
+      "key_findings": {
+        "agentic_vs_manual": "Agentic AI uses 6.1-16.2 kWh/day for 5,000 documents vs 36.3-194.7 kWh/day manual",
+        "energy_reduction": "70-90% energy reduction with agentic AI",
+        "co2_reduction": "90-97% lower CO2 emissions",
+        "water_usage_agentic": "1.1-4.9 L/day vs 35.1-58.4 L/day manual",
+        "per_document": "~0.50 Wh energy baseline per document",
+        "wue_cloud": "0.18-0.30 L/kWh (Google Cloud PUE 1.09)",
+        "note": "No direct single-chat vs agentic comparison available in literature"
+      },
+      "sources": [
+        "https://arxiv.org/pdf/2511.07097",
+        "https://market.us/report/agentic-ai-in-energy-market/",
+        "https://blog.equinix.com/blog/2024/11/20/what-are-agentic-ai-workflows/"
+      ]
+    }
+  ],
+  "synthesis": {
+    "per_token_electricity": "~0.0006 Wh (GPT-4o) to ~0.0038 Wh (GPT-5 average)",
+    "per_query_electricity": "0.3 Wh (simple) to 40 Wh (long context 100k tokens)",
+    "per_query_water": "0.001-0.03 mL (1-30 microliters) - inferred from WUE",
+    "agent_multiplier_energy": "10-50x more tokens = 10-50x more energy per task",
+    "agent_vs_human_tradeoff": "Agents use more energy than chat but 70-90% less than human manual processes",
+    "carbon_context": "Single query ~0.3g CO2e (efficient inference) vs driving a car 1.3m or charging phone ~80%",
+    "water_context": "10-20 queries = 1 drop of water; 1M queries = 1-30 liters"
+  }
+}

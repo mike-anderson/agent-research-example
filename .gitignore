@@ -1,0 +1,37 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual environment and artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.local/
+
+# npm cache
+.npm/
+
+# Claude CLI cache (MCP logs, etc.)
+.cache/
+
+# Git config (created by worker)
+.gitconfig
+
+# Editor artifacts
+*.swp
+*~
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.log
+
+# Ignore CLAUDE.md at repo root (SDK may create it, but canonical one is in dossier/)
+/CLAUDE.md
+
+# Note: We intentionally DO NOT ignore:
+# - .claude/ (session persistence)
+# - .migration-version (migration tracking)
+# - dossier/CLAUDE.md (the actual research instructions)

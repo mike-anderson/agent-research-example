@@ -1,0 +1,27 @@
+[
+  {
+    "content": "Build consolidated report with key claims for the talk",
+    "status": "completed",
+    "activeForm": "Building consolidated report with key claims for the talk"
+  },
+  {
+    "content": "Find Andrew Ng Snowflake BUILD fireside chat (link, transcript, slides)",
+    "status": "completed",
+    "activeForm": "Finding Andrew Ng Snowflake BUILD fireside chat (link, transcript, slides)"
+  },
+  {
+    "content": "Research agent persistence mechanisms (files, memories, skills, vector DBs)",
+    "status": "in_progress",
+    "activeForm": "Researching agent persistence mechanisms (files, memories, skills, vector DBs)"
+  },
+  {
+    "content": "Create detailed MCP technical explanation (simple but how it works)",
+    "status": "pending",
+    "activeForm": "Creating detailed MCP technical explanation (simple but how it works)"
+  },
+  {
+    "content": "Compile early AI agent definitions with citations",
+    "status": "pending",
+    "activeForm": "Compiling early AI agent definitions with citations"
+  }
+]

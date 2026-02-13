@@ -1,0 +1,34 @@
+@startuml
+skinparam componentStyle rectangle
+skinparam backgroundColor transparent
+skinparam defaultTextAlignment center
+
+package "AI Models (MCP Clients)" as clients {
+  [Claude]
+  [GPT-4]
+  [Gemini]
+  [Others]
+}
+
+package "MCP Protocol" as protocol {
+  component "Universal Translator" as translator
+}
+
+package "MCP Servers" as servers {
+  [Salesforce]
+  [Calendar]
+  [Slack]
+  [GitHub]
+}
+
+clients -down-> protocol : JSON-RPC\n(standard messaging)
+note on link
+  Standardized communication
+end note
+
+protocol -down-> servers : Routes to\nappropriate server
+note on link
+  Protocol handles routing
+end note
+
+@enduml

@@ -1,0 +1,32 @@
+@startuml
+skinparam ActivityBackgroundColor #E3F2FD
+skinparam ActivityBorderColor #1976D2
+
+title Cycle 2: Parallel Analysis
+
+start
+
+:THOUGHT
+Missing region
+values;
+
+fork
+  :ACTION
+  Clean data;
+  :OBSERVATION
+  95% complete;
+fork again
+  :ACTION
+  Analyze APAC;
+  :OBSERVATION
+  +23% growth;
+fork again
+  :ACTION
+  Analyze EMEA;
+  :OBSERVATION
+  -5% decline;
+end fork
+
+stop
+
+@enduml

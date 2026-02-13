@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-12",
+  "query": "Anthropic Claude agent skills paradigm 2025 2026 how skills work modular capabilities progressive context loading",
+  "tool": "perplexity_search",
+  "result": {
+    "summary": "Claude Agent Skills (launched October 2025) solve the context window problem by packaging specialized capabilities into modular folders that load on-demand, using a three-tier progressive disclosure system rather than pre-loading all tooling upfront.",
+    "key_findings": [
+      "Three-level architecture: Metadata layer (30-50 tokens per skill), Instruction layer (loaded on demand), Supporting files (accessed as needed)",
+      "Progressive context loading: ~95% context window preserved by loading only metadata initially vs 72K tokens for 50+ MCP tools upfront",
+      "Skills can bundle executable code for deterministic invocation",
+      "Memory compression for sustained operations: summarizes conversation history, preserves decisions/bugs, discards redundant outputs",
+      "Hybrid context strategy: CLAUDE.md files load initially, glob/grep enable just-in-time discovery"
+    ],
+    "sources": [
+      "https://www.mcpjam.com/blog/claude-agent-skills",
+      "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "https://www.youtube.com/watch?v=DQHFow2NoQc",
+      "https://www.anthropic.com/engineering/advanced-tool-use",
+      "https://tylerfolkman.substack.com/p/the-complete-guide-to-claude-skills",
+      "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "https://www.anthropic.com/engineering/code-execution-with-mcp"
+    ]
+  }
+}

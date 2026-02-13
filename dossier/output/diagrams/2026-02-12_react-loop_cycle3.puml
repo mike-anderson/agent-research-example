@@ -1,0 +1,21 @@
+@startuml
+skinparam ActivityBackgroundColor #E3F2FD
+skinparam ActivityBorderColor #1976D2
+
+title Cycle 3: Report Generation
+
+start
+
+:THOUGHT
+Generate
+report;
+
+:ACTION
+Compile results;
+
+:OBSERVATION
+Report complete;
+
+stop
+
+@enduml

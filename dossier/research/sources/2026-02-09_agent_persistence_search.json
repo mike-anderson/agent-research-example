@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-02-09",
+  "queries": [
+    "AI agent persistence mechanisms memory systems long-term memory vector databases embeddings RAG retrieval augmented generation agent skills local file storage session state 2024 2025",
+    "AI agent skills custom tools MCP servers Claude Code skills Cowork plug-ins agent capabilities extensions persistent workflows how agents learn new capabilities"
+  ],
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Three core persistence mechanisms: memory systems, vector databases/RAG, local/session storage",
+    "Mem0: scalable long-term memory for conversational coherence",
+    "Model Context Protocol (MCP) provides distributed memory across tools, devices, sessions",
+    "Persistent agent profiles enable continuity without user prompting",
+    "Vector databases (Chroma, Weaviate, Pinecone, Qdrant, Milvus) store external memory beyond context windows",
+    "RAG (Retrieval-Augmented Generation) enables agent skills like pattern inference and multi-tool access",
+    "Security risk: memory becomes attack vector via prompt injection that persists across sessions",
+    "Solution: session identity with fresh 'identity discs' per mission, runtime attestation, non-persistent credentials",
+    "Agent Skills: reusable capability packages bundling instructions, metadata, scripts, resources",
+    "Skills exist in three scopes: Project Skills, Personal Skills, Plugin Skills",
+    "SKILL.md files contain plain-English descriptions of what Skill does, how to use, tool permissions",
+    "Progressive context loading: scan YAML frontmatter at startup, load full details only when relevant (token-efficient)",
+    "Claude Agent SDK provides context management, file operations, tool calls, code execution",
+    "Connectors feature: Claude interfaces with external applications and local files",
+    "JetBrains integration: Claude Agent with MCP server access to IDE capabilities",
+    "Claude Chrome extension: DOM access, tab navigation, web workflows (form filling, research, data extraction)",
+    "Context engineering replacing static prompt engineering as mechanism for agents to acquire expertise"
+  ],
+  "sources": [
+    "https://www.paloaltonetworks.com/blog/2025/05/unit-42-develops-agentic-ai-attack-framework/",
+    "http://newamerica.org/oti/briefs/ai-agents-and-memory/",
+    "https://unmitigatedrisk.com/?p=1075",
+    "https://www.letta.com/blog/ai-agents-stack",
+    "https://arxiv.org/pdf/2504.19413",
+    "https://www.pixeltable.com/blog/building-memory-powered-ai-stateful-agents-pixeltable",
+    "https://tessl.io/blog/anthropic-gives-claude-code-contextual-intelligence-with-agent-skills/",
+    "https://blog.jetbrains.com/ai/2025/09/introducing-claude-agent-in-jetbrains-ides/",
+    "https://www.datastudios.org/post/claude-chrome-extension-browser-agent-capabilities-productivity-workflows-and-privacy-implication",
+    "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+    "https://www.anthropic.com/engineering/advanced-tool-use"
+  ],
+  "notes": "Comprehensive coverage of persistence mechanisms. Agent Skills are THE key innovation for Claude's persistent capabilities. Security implications of persistent memory are critical (session-spanning attacks). Context engineering is replacing prompt engineering."
+}

@@ -1,0 +1,46 @@
+@startuml
+skinparam linetype ortho
+skinparam ActivityBackgroundColor #E3F2FD
+skinparam ActivityBorderColor #1976D2
+
+title ReAct Loop: Q4 Sales Analysis
+
+|Cycle 1|
+start
+:THOUGHT
+I need Q4 sales data;
+:ACTION
+Query database;
+:OBSERVATION
+50,000 records;
+
+|Cycle 2 (Parallel)|
+:THOUGHT
+Missing region values;
+fork
+  :ACTION
+  Clean data;
+  :OBSERVATION
+  95% complete;
+fork again
+  :ACTION
+  Analyze APAC;
+  :OBSERVATION
+  +23% growth;
+fork again
+  :ACTION
+  Analyze EMEA;
+  :OBSERVATION
+  -5% decline;
+end fork
+
+|Cycle 3|
+:THOUGHT
+Generate report;
+:ACTION
+Compile results;
+:OBSERVATION
+Report complete;
+stop
+
+@enduml

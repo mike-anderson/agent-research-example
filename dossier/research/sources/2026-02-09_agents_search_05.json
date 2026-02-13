@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "Anthropic Claude tool use API timeline Claude 3 Claude 3.5 Sonnet when launched tool calling capabilities computer use",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Claude 2.1 (November 21, 2023): First beta tool use - API calls, calculator, databases",
+    "Claude 3 family (Haiku, Sonnet, Opus): March 2024 launch with enhanced tool integration",
+    "Claude 3.5 Sonnet: June 2024 with advanced coding, math, tool integration",
+    "Claude Code (terminal-based coding agent): Post-2024 release",
+    "Claude Opus 4.6: February 5, 2026 with long-horizon adaptive thinking, 1M context, fine-grained tool streaming",
+    "Progressive improvement from basic tool calling (2023) to full agentic systems (2024-2026)"
+  ],
+  "sources": [
+    "https://help.apiyi.com/en/claude-5-latest-news-2026-features-release-en.html",
+    "https://timelines.issarice.com/wiki/Timeline_of_Anthropic",
+    "https://www.anthropic.com/news/claude-2-1",
+    "https://releasebot.io/updates/anthropic",
+    "https://www.anthropic.com/transparency",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://github.com/anthropics/claude-code/releases"
+  ],
+  "notes": "Anthropic timeline: tool use beta Nov 2023 → Claude 3 family March 2024 → Claude 3.5 June 2024 → agentic features 2024-2026. Need to find Cowork launch date."
+}

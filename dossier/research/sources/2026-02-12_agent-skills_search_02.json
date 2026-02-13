@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-02-12",
+  "query": "agent skills vs MCP Model Context Protocol comparison architecture differences tool integration",
+  "tool": "perplexity_search",
+  "result": {
+    "summary": "Agent skills are modular, reusable, externally defined code-based capabilities that agents execute directly, while MCP is a standardized server architecture that provides tool access and structured context through external services.",
+    "key_differences": {
+      "agent_skills": {
+        "architecture": "Well-defined functional endpoints with clear inputs, outputs, deterministic behavior, permissioned access, auditable execution",
+        "deployment": "Local files and directories containing plain-text instructions and executable code",
+        "loading": "Loads skill descriptions initially, retrieves full instruction body (up to 5,000 tokens) only when relevant",
+        "execution": "Agents decide which skill to use, when, and how - LLM interprets natural language instructions",
+        "requirements": "LLM must access files and have code interpreter for running executable code",
+        "advantages": "Minimal setup (markdown files only), local execution with no network overhead, steers agent behavior with natural language"
+      },
+      "mcp": {
+        "architecture": "Secure capability layer and central router standardizing communication between agents and external systems",
+        "deployment": "External servers requiring network communication",
+        "loading": "Dumps all tool schemas at once",
+        "execution": "Agents decide which tool to run and when - deterministic API calls using fixed schemas",
+        "requirements": "MCP client built into AI application with tool-calling ability",
+        "advantages": "Broader knowledge bases for planning through external integrations, moderate setup complexity"
+      }
+    },
+    "sources": [
+      "https://cirriussolutions.com/agent-vs-mcp-vs-skills/",
+      "https://www.youtube.com/watch?v=6wdvSH61xGw",
+      "https://cra.mr/mcp-skills-and-agents/",
+      "https://www.llamaindex.ai/blog/skills-vs-mcp-tools-for-agents-when-to-use-what",
+      "https://metacircuits.substack.com/p/the-285-billion-question-skills-vs",
+      "https://www.k-dense.ai/examples/session_20251231_185247_6dce8fea6faa/writing_outputs/final/agent_skills_vs_mcp_report.pdf"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-02-12T00:00:00Z",
+  "query": "process mining validation rules inconsistency business process automation real world failures",
+  "tool": "perplexity_search",
+  "findings": {
+    "summary": "Process mining projects frequently encounter validation rule inconsistencies due to data quality issues, inadequate validation protocols, and gaps between designed processes and actual system implementations.",
+    "key_sources_of_inconsistencies": [
+      {
+        "issue": "Data integrity failures",
+        "details": "Inaccurate or incomplete data recording undermines validation effectiveness. Process mining relies heavily on accurate event log data across enterprise systems, and poor data quality leads to misleading results."
+      },
+      {
+        "issue": "Inadequate validation protocols",
+        "details": "Organizations often lack comprehensive validation procedures with clearly defined objectives and specific acceptance criteria. System configurations, user workarounds, and misinterpreted requirements cause actual process execution to diverge from documented blueprints."
+      },
+      {
+        "issue": "Compliance monitoring gaps",
+        "details": "Snapshot-based audits during specific periods do not ensure continuous adherence to rules, and actual compliance frequently drops after audits conclude."
+      }
+    ],
+    "failure_patterns": [
+      "Source systems may restrict data exports or prevent direct system access",
+      "Missing event data for specific process steps—particularly manual or non-digitized activities",
+      "Obtaining data access permissions is challenging",
+      "Process mining implementations typically require 12 to 24 months, yet stakeholders have unrealistic expectations"
+    ],
+    "sources": [
+      "https://www.processmaker.com/blog/5-reasons-process-mining-projects-fail-and-how-to-overcome-them/",
+      "https://totalpharmaceuticaltopics.com/2024/06/5-common-issues-encountered-during-process-validation-and-solutions/",
+      "https://aris.com/resources/compliance-with-process-mining/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11646219/"
+    ]
+  }
+}

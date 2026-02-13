@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "AI agent definition history who coined the term autonomous agent artificial intelligence Russell Norvig Wooldridge",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Brustoloni (1991): autonomous agents as systems capable of autonomous, purposeful action in the real world",
+    "Maes (1995): computational systems that inhabit complex dynamic environment, sense and act autonomously",
+    "Franklin and Graesser (1997): comprehensive definition - system situated in environment that senses and acts over time in pursuit of own agenda"
+  ],
+  "sources": [
+    "https://blog.agent.ai/defining-the-role-of-autonomous-systems-in-agentic-ai",
+    "https://www.astera.com/type/blog/autonomous-ai-agents/",
+    "https://en.wikipedia.org/wiki/Autonomous_agent",
+    "https://www.creatio.com/glossary/autonomous-ai-agents",
+    "https://shelf.io/blog/the-evolution-of-ai-introducing-autonomous-ai-agents/",
+    "https://kodexolabs.com/what-are-autonomous-ai-agents/",
+    "https://www.salesforce.com/ap/agentforce/ai-agents/autonomous-agents/",
+    "https://www.ibm.com/think/topics/ai-agents",
+    "https://aws.amazon.com/what-is/ai-agents/"
+  ],
+  "notes": "Early 1990s formalization of autonomous agents. Need to search for Russell/Norvig AI textbook and Wooldridge specifically."
+}

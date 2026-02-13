@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "Agentic AI token consumption overhead",
+  "query": "agentic AI systems token consumption overhead cost analysis versus chat prompts",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "Agentic AI systems consume 5-20x more tokens than simple chat prompts due to multi-step reasoning, tool calls, context maintenance, retries, and inter-agent coordination.",
+    "key_findings": [
+      "Single interaction escalates from ~100 tokens in basic chats to 2,000-10,000 tokens in agentic workflows",
+      "Input tokens dominate: 53.9% of total usage across phases",
+      "In agentic software engineering, code review consumes 59.4% of tokens",
+      "Complex agents with tools see 5-20x multipliers from loops and retries",
+      "300-token query can hit 5,000-10,000 tokens with system prompts, history, tools, and chains",
+      "At 50,000 daily requests ($10/M tokens): $9,000-$10,000 monthly inference costs"
+    ],
+    "overhead_drivers": [
+      "Reasoning chains",
+      "Tool calls",
+      "Context maintenance",
+      "Retries and verification loops",
+      "Multi-agent coordination"
+    ],
+    "sources": [
+      "https://www.datarobot.com/blog/cut-agentic-ai-development-costs/",
+      "https://arxiv.org/html/2601.14470v1",
+      "https://ittech-pulse.com/our-tech-insights/the-hidden-cost-of-ai-agents-token-spend-latency-and-infrastructure-trade-offs/",
+      "https://www.getmonetizely.com/articles/what-are-the-pros-and-cons-of-token-based-pricing-for-agentic-ai",
+      "https://gradientflow.substack.com/p/agentic-ai-applications-a-field-guide",
+      "https://galileo.ai/blog/hidden-cost-of-agentic-ai",
+      "https://www.holisticai.com/blog/dont-throw-good-agents-after-bad",
+      "https://machinelearningmastery.com/7-important-considerations-before-deploying-agentic-ai-in-production/"
+    ]
+  }
+}

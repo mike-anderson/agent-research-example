@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "LLM agents ReAct pattern Thought Action Observation origins Yao Shunyu 2022 chain of thought reasoning and acting",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "ReAct pattern introduced by Yao et al. in 2022",
+    "ReAct = Reasoning and Acting",
+    "Cycle: Thought → Action → Observation → repeat until solution",
+    "Overcomes hallucination by allowing LLM to retrieve real information from external tools",
+    "Extends Chain-of-Thought (CoT) prompting with external environment interaction",
+    "Implemented through prompt templates and parsing logic, not built-in LLM capability",
+    "Outperforms baselines on language and decision-making tasks"
+  ],
+  "sources": [
+    "https://www.dailydoseofds.com/ai-agents-crash-course-part-10-with-implementation/",
+    "https://dev.to/jamesli/react-vs-plan-and-execute-a-practical-comparison-of-llm-agent-patterns-4gh9",
+    "https://www.salesforce.com/agentforce/ai-agents/react-agents/",
+    "https://www.promptingguide.ai/techniques/react",
+    "https://www.ibm.com/think/topics/react-agent",
+    "https://til.simonwillison.net/llms/python-react-pattern"
+  ],
+  "notes": "ReAct is the foundational agent loop pattern. Yao et al. 2022 is the key citation. Need to find the original paper and related CoT research."
+}

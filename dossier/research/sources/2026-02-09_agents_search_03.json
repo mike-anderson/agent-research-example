@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "GPT-4 function calling tool use API history OpenAI 2023 when introduced LLM tool calling evolution Anthropic Claude",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "OpenAI GPT-4 function calling introduced November 2023 with GPT-4 Turbo",
+    "Started with 'functions' parameter, evolved to 'tools' parameter for better flexibility",
+    "GPT-4 launched March 14, 2023, general API availability July 6, 2023",
+    "ChatGPT plugins (March 2023) were separate from core API tool calling",
+    "Anthropic Claude launched March 14, 2023 (same day as GPT-4)",
+    "Claude evolved tool use separately with XML-based tool calling in Claude 2 (mid-2023) and Claude 3 (2024)"
+  ],
+  "sources": [
+    "https://www.lxahub.com/stories/the-history-of-openai",
+    "https://techcrunch.com/2023/07/06/openai-makes-gpt-4-generally-available/",
+    "https://www.searchenginejournal.com/history-of-chatgpt-timeline/488370/",
+    "https://platform.openai.com/docs/changelog",
+    "https://openai.com/index/gpt-4-api-general-availability/",
+    "https://platform.openai.com/docs/deprecations",
+    "https://openai.com/index/gpt-4-research/"
+  ],
+  "notes": "Tool calling is recent (2023-2024). GPT-4 Turbo November 2023 was key milestone. Need Anthropic-specific tool use timeline and MCP announcement."
+}

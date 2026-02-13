@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "Claude Code Cursor Windsurf GitHub Copilot CLI comparison agent capabilities 2024 2025 autonomous coding",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Claude Code: Highest autonomous capabilities - terminal-native CLI, top multi-step planning/execution",
+    "Cursor: Strong agentic with Composer mode, 8 parallel agents, 39% higher merged PR rate",
+    "GitHub Copilot: Lags in autonomy, focuses on real-time completions, added issue completion 2025 but not fully autonomous",
+    "Multi-step planning: Claude ✅✅✅, Cursor ✅✅, Copilot ❌",
+    "Autonomous execution: Claude ✅✅✅, Cursor ✅✅, Copilot ❌",
+    "Multi-file modification: Claude ✅✅✅, Cursor ✅✅, Copilot ✅",
+    "Claude Code: 77.2% SWE-bench solve rate with Sonnet 4.5",
+    "Cursor: VS Code fork IDE with visual diffs, multi-model support, scales to 500+ engineers",
+    "Copilot: $10/mo, broad IDE integration, Microsoft ecosystem, less agentic",
+    "Trade-offs: AI can increase task time 19% or code duplication 8x without proper context"
+  ],
+  "sources": [
+    "https://www.augmentcode.com/tools/ai-code-comparison-github-copilot-vs-cursor-vs-claude-code",
+    "https://forum.cursor.com/t/comparison-claude-vs-cursor-vs-copilot-review-from-a-regular-coder/130701",
+    "https://angelo-lima.fr/en/claude-code-vs-cursor-vs-copilot-en/",
+    "https://localaimaster.com/tools/best-ai-coding-tools",
+    "https://dev.to/ciphernutz/cursor-vs-github-copilot-vs-claude-code-55k5",
+    "https://artificialanalysis.ai/insights/coding-agents-comparison"
+  ],
+  "notes": "Clear spectrum: Copilot=autocomplete, Cursor=supervised agent, Claude Code=autonomous agent. Perfect for demonstrating the grey zone."
+}

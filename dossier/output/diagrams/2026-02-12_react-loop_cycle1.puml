@@ -1,0 +1,21 @@
+@startuml
+skinparam ActivityBackgroundColor #E3F2FD
+skinparam ActivityBorderColor #1976D2
+
+title Cycle 1: Data Retrieval
+
+start
+
+:THOUGHT
+I need Q4
+sales data;
+
+:ACTION
+Query database;
+
+:OBSERVATION
+50,000 records;
+
+stop
+
+@enduml

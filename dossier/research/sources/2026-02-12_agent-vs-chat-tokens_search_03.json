@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "LLM agent reasoning traces token multiplier",
+  "query": "LLM agent reasoning traces chain of thought token multiplier benchmark studies",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "No benchmark studies directly quantify a 'chain of thought token multiplier' for LLM agent reasoning traces, but several analyze reasoning trace length, token usage, and scaling effects in agent performance.",
+    "key_findings": [
+      "Apple's research on reasoning models (LRMs) identifies counter-intuitive scaling limit",
+      "Reasoning effort increases with problem complexity up to threshold, then declines despite sufficient token budgets",
+      "TRAIL benchmark evaluates agentic traces (up to 6M input tokens, >200k average)",
+      "Increasing reasoning output tokens improves error detection and performance",
+      "State-of-the-art models scoring <12% on high-reasoning settings",
+      "Critic models improve error detection linearly with log K (majority voting)",
+      "Longer traces from large reasoning models key to robust evaluation"
+    ],
+    "benchmarks": [
+      {
+        "name": "SeekBench",
+        "description": "Process-level eval of 1,800+ trace steps for grounding, recovery, and calibration in search agents"
+      },
+      {
+        "name": "TRAIL",
+        "description": "148 traces with 841 errors; tests long-context reasoning, planning failures"
+      },
+      {
+        "name": "Replication benchmark",
+        "description": "End-to-end scientific workflows, scoring trace transparency and rigor"
+      }
+    ],
+    "sources": [
+      "https://machinelearning.apple.com/research/illusion-of-thinking",
+      "https://www.cos.io/benchmarking-llm-agents-on-scientific-tasks",
+      "https://arxiv.org/html/2502.12289v2",
+      "https://futuresearch.ai/llm-agent-eval/",
+      "https://openreview.net/forum?id=r0L9GwlnzP",
+      "https://www.patronus.ai/blog/introducing-trail-a-benchmark-for-agentic-evaluation",
+      "https://research.ibm.com/blog/AI-agent-benchmarks",
+      "https://dl.acm.org/doi/full/10.1145/3784013.3784018",
+      "https://mobisoftinfotech.com/resources/blog/ai-development/llm-evaluation-for-ai-agent-development"
+    ]
+  }
+}

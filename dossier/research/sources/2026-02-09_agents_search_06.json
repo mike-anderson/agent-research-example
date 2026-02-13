@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "authoritative talks blogs AI agents Andrew Ng Andrej Karpathy Yann LeCun talks presentations conferences 2024 2025",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Andrew Ng calls agentic AI 'the one most important AI technology trend'",
+    "Ng emphasizes agentic orchestration layers for easier application building and reduced development costs",
+    "AAAI-25 Keynote (Feb 28, 2025): 'AI, Agents and Applications'",
+    "ASU+GSV Summit 2025 (April 11, 2025): Agentic AI workflows, foundation models, application layer",
+    "Snowflake BUILD 2025 (June 17, 2025): 'Enabling Everyone To Build With AI'",
+    "Snowflake BUILD 2025 Fireside (Nov 10, 2025): 'The AI Blueprint for the Next Decade'",
+    "DeepLearning.AI hosts AI Developer Conference with hands-on workshops"
+  ],
+  "sources": [
+    "https://aaai.org/conference/aaai/aaai-25/aaai-25-invited-speakers/",
+    "https://www.crescendo.ai/blog/top-keynote-speakers-on-artificial-intelligence",
+    "https://ai-dev.deeplearning.ai",
+    "https://www.youtube.com/watch?v=8m4T8ooO5hs",
+    "https://www.youtube.com/watch?v=XOJ_QuriBmA",
+    "https://www.youtube.com/watch?v=-HWNc-Hd90U",
+    "https://www.youtube.com/playlist?list=PLrKGAzovU85fu8xkYM6j2Hza5kNryWJRl"
+  ],
+  "notes": "Andrew Ng is THE authoritative voice on agentic AI for 2024-2025. Multiple talks available on YouTube. Need to search for Karpathy/LeCun separately and find Anthropic team voices."
+}

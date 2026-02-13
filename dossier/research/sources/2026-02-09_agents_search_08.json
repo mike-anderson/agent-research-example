@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "agentic qualities what makes system agentic autonomy goal-directedness persistence vs chatbot reactive AI",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Three core agentic qualities: autonomy, goal-directedness, persistence",
+    "Autonomy: operates independently without constant human input, decides actions, plans, executes",
+    "Goal-directedness: receives high-level objectives, breaks into sub-tasks, reasons through steps, pursues completion proactively",
+    "Persistence: adapts, self-corrects, iterates plans, maintains progress in dynamic environments",
+    "Additional traits: reasoning, memory, real-time adaptability, learning from feedback",
+    "Reactive chatbots: one-shot responses, prompt-dependent, no follow-through",
+    "Agentic AI: proactive, multi-step actions, self-sustained workflows",
+    "Shift from prompt-response to full agency"
+  ],
+  "sources": [
+    "https://www.thehackettgroup.com/glossary/agentic-ai/",
+    "https://www.workday.com/en-ch/topics/ai/agentic-ai.html",
+    "https://www.salesforce.com/agentforce/what-is-agentic-ai/",
+    "https://aerospike.com/blog/agentic-ai-explained/",
+    "https://www.moveworks.com/us/en/resources/blog/what-does-agentic-mean",
+    "https://aws.amazon.com/what-is/agentic-ai/",
+    "https://www.micron.com/about/micron-glossary/agentic-ai",
+    "https://www.ibm.com/think/topics/agentic-ai",
+    "https://www.oracle.com/artificial-intelligence/agentic-ai/"
+  ],
+  "notes": "Clear framework for defining agentic qualities. This provides the spectrum analysis foundation: ChatGPT=reactive, Cowork=agentic, Claude Code=fully agentic."
+}

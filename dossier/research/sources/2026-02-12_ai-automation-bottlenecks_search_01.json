@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-02-12T00:00:00Z",
+  "query": "AI process automation bottlenecks challenges failures 2024 2025",
+  "tool": "perplexity_search",
+  "findings": {
+    "summary": "AI process automation in 2024-2025 faces key bottlenecks including poor data quality, low organizational maturity, integration issues with legacy systems, employee resistance, security risks, and implementation failures due to inadequate training and overhyped expectations.",
+    "primary_bottlenecks": [
+      {
+        "issue": "Data Quality Issues",
+        "details": "Inconsistent, fragmented, or poor-quality data undermines AI effectiveness, with 77% of organizations rating their data as average/poor and 95% facing challenges during AI rollout."
+      },
+      {
+        "issue": "Automation Maturity Gaps",
+        "details": "Only 33% have integrated workflow automation, and just 3% use advanced RPA/AI/ML; over 45% of processes remain paper-based despite digital pushes."
+      },
+      {
+        "issue": "Legacy System Integration",
+        "details": "Outdated systems lacking APIs hinder progress, requiring middleware or RPA bridges."
+      },
+      {
+        "issue": "Talent and Adoption Barriers",
+        "details": "22% cite user/stakeholder resistance, 33% lack skilled personnel, and half of employees feel under-trained for AI, leading to failed investments."
+      },
+      {
+        "issue": "Security, Privacy, and Governance",
+        "details": "New vulnerabilities from AI demand encryption and anomaly detection; challenges include bias, explainability, GDPR/CCPA compliance, and balancing innovation with regulation."
+      },
+      {
+        "issue": "High Costs and Change Management",
+        "details": "Implementation expenses surged (consulting from $1.34B in 2023 to $3.75B in 2024), with risks of 'expensive failures' from rushed rollouts without reskilling."
+      }
+    ],
+    "sources": [
+      "https://thinkbot.agency/blog/ai-business-process-automation-trends-2025",
+      "https://info.aiim.org/aiim-blog/ai-automation-trends-2024-insights-2025-outlook",
+      "https://codewave.com/insights/future-business-process-automation-trends/",
+      "https://inkeep.com/blog/business-automation-2025",
+      "https://www.next-step.es/en/ia-trends-and-challenges-in-2025/",
+      "https://blog.totaltek.com/how-ai-and-automation-are-reshaping-business-processes-in-2025",
+      "https://www.forrester.com/blogs/predictions-2025-automation/",
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "o1 reasoning tokens pricing",
+  "query": "\"o1-preview\" OR \"o1-mini\" reasoning tokens pricing cost comparison standard GPT models",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "o1-preview costs $15 per million input tokens and $60 per million output tokens, while o1-mini is significantly cheaper at $3 per million input tokens and $12 per million output tokens.",
+    "key_findings": [
+      "o1-preview is about 5x more expensive on input and output compared to o1-mini",
+      "o1-mini is 80% cheaper on input costs",
+      "GPT-4o: $5 input / $15 output per 1M tokens—cheaper than o1-preview but more than o1-mini on input",
+      "o1 models emphasize reasoning tokens (extended 'thinking' before output), billed as standard input/output but with higher costs",
+      "o1-preview suits complex, high-accuracy tasks despite higher cost",
+      "o1-mini fits budget/latency-sensitive apps like coding"
+    ],
+    "pricing_table": {
+      "o1-preview": {
+        "input": "$15 / 1M tokens",
+        "output": "$60 / 1M tokens",
+        "context_window": "~128K tokens"
+      },
+      "o1-mini": {
+        "input": "$3 / 1M tokens",
+        "output": "$12 / 1M tokens",
+        "context_window": "~200K tokens"
+      },
+      "gpt-4o": {
+        "input": "$5 / 1M tokens",
+        "output": "$15 / 1M tokens"
+      }
+    },
+    "sources": [
+      "https://airank.dev/models/compare/o1-mini-vs-o1-preview",
+      "https://anotherwrapper.com/tools/llm-pricing/o1-preview/o1-mini",
+      "https://kanerika.com/blogs/chatgpt-o1-preview-vs-o1-mini/",
+      "https://docgpt.ai/chatgpt-introducing-o1-preview-and-o1-mini-september-2024/",
+      "https://developers.openai.com/api/docs/pricing/",
+      "https://openai.com/api/pricing/",
+      "https://llm-stats.com/models/compare/o1-mini-vs-o1-preview"
+    ]
+  }
+}

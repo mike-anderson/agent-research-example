@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "Reasoning models token overhead",
+  "query": "reasoning models token overhead OpenAI o1 Claude Opus thinking budget cost multiplier",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "Reasoning models like OpenAI's o1 incur 3-5x token overhead from Chain-of-Thought (CoT) generation compared to direct answers, while Anthropic's Claude Opus uses extended thinking with similar multipliers.",
+    "key_findings": [
+      "OpenAI o1 models explicitly charge for reasoning tokens as a separate, high-cost category—up to 6x more expensive than input tokens and 2-4x more than standard output tokens",
+      "This overhead can exhaust token limits before final output, especially in production",
+      "Claude Opus applies a cost multiplier via extended thinking tokens, akin to o1's reasoning tokens",
+      "Thinking budget constraining reasoning tokens can compress CoT output by 2-3x (e.g., 258 to 86 tokens)",
+      "Frameworks like TALE achieve 50-67% token reduction with <3% accuracy loss",
+      "Attacks can amplify overhead to 3-6.5x on benchmarks like GSM8K"
+    ],
+    "multiplier_table": {
+      "openai_o1_o3": {
+        "multiplier": "3-5x (CoT), up to 6x reasoning vs. input",
+        "cost_notes": "Reasoning tokens most expensive; limits via max_tokens"
+      },
+      "claude_opus": {
+        "multiplier": "Similar to o1 (extended thinking)",
+        "cost_notes": "Tiered costs; sequential output 2-4x input"
+      },
+      "mitigation_tale": {
+        "reduction": "50-67% reduction",
+        "method": "Dynamic budget per problem complexity"
+      }
+    },
+    "sources": [
+      "https://labs.adaline.ai/p/inside-reasoning-models-openai-o3",
+      "https://arxiv.org/html/2412.18547v5",
+      "https://portkey.ai/blog/chain-of-thought-using-o1-models/",
+      "https://www.codeant.ai/blogs/input-vs-output-vs-reasoning-tokens-cost",
+      "https://platform.openai.com/docs/guides/reasoning",
+      "https://openai.com/index/evaluating-chain-of-thought-monitorability/",
+      "https://epochai.substack.com/p/how-far-can-reasoning-models-scale",
+      "https://community.openai.com/t/is-gpt-4-1-mini-api-getting-retired-gpt-5-mini-too-slow/1373166",
+      "https://openreview.net/forum?id=g0uBExrnjz"
+    ]
+  }
+}

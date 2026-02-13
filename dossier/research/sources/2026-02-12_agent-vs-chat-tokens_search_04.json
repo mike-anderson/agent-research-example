@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "Claude Code agent token usage statistics",
+  "query": "Claude Code agent token usage statistics median session cost analysis 2025 2026",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "Claude Code agent token usage shows significant efficiency gains from December 2025 to January 2026, with median session costs dropping due to lower tokens per session (from ~40,246 to 14,328, a 64% reduction).",
+    "key_findings": [
+      "Monthly totals: Messages rose 181% (28,909 to 81,379), sessions increased 148% (88 to 218), but total tokens fell 12% (3,541,633 to 3,123,501)",
+      "Averages per session: Tokens/session dropped 64% to 14,328; tokens/message fell 69% (122.5 to 38.4)",
+      "Weekly medians in January: Week 1 at 22,459 tokens/session; Week 3 at 6,503",
+      "Estimated context per session: Decreased 63% (December: ~1.5M tokens; January: ~550K tokens)",
+      "Daily outliers: High-activity day (Jan 11) used 1.38M tokens (22 sessions, 4.8x average), efficient day (Jan 20) used 181K tokens (31 sessions, ~5.8K tokens/session)"
+    ],
+    "sources": [
+      "https://www.aledlie.com/reports/2026-01-20-claude-usage-analysis/",
+      "https://www.incremys.com/en/resources/blog/claude-statistics",
+      "https://www.simonpcouch.com/blog/2026-01-20-cc-impact/",
+      "https://fatjoe.com/blog/claude-ai-stats/",
+      "https://shipyard.build/blog/claude-code-track-usage/",
+      "https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point",
+      "https://github.com/anthropics/claude-code/issues/10388"
+    ]
+  }
+}

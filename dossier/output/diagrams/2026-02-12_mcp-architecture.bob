@@ -1,0 +1,21 @@
+
++-------------------------------------------+
+|      AI Models (MCP Clients)              |
+|  Claude | GPT-4 | Gemini | Others         |
++---------------------+---------------------+
+                      |
+          JSON-RPC (standard messaging)
+                      |
+                      v
++-------------------------------------------+
+|         MCP Protocol                      |
+|      (Universal Translator)               |
++---------------------+---------------------+
+                      |
+       Routes to appropriate server
+                      |
+                      v
++-------------------------------------------+
+|          MCP Servers                      |
+| Salesforce | Calendar | Slack | GitHub    |
++-------------------------------------------+

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "AI agent token usage vs multiple ChatGPT prompts",
+  "query": "AI agent token usage vs multiple ChatGPT prompts efficiency comparison 2024 2025",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "AI agents typically consume 3-10x more tokens per session than multiple sequential ChatGPT prompts for equivalent tasks, due to iterative reasoning, tool calls, and state management, but offer higher efficiency for complex workflows in 2024-2025 usage data.",
+    "key_findings": [
+      "Shift to agent-style workloads: By late 2025, reasoning-optimized models exceeded 50% of open-source token usage",
+      "Average prompt tokens per request rose 4x to ~6K, completions tripled to ~400",
+      "Median Claude Code session (24 requests) used 592K total tokens (5 user messages + 19 tool responses)",
+      "Basic chatbot uses ~500 tokens/interaction vs 50K for document analysis",
+      "Organizations discover 3-5x more usage than expected without tracking"
+    ],
+    "sources": [
+      "https://openrouter.ai/state-of-ai",
+      "https://larridin.com/blog/ai-usage-token-visibility",
+      "https://www.simonpcouch.com/blog/2026-01-20-cc-impact/",
+      "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+      "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+      "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+      "https://www.vellum.ai/llm-leaderboard"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-02-12",
+  "query": "programmatic tool calling Anthropic 2025 reduce inference passes orchestrate tools Python script efficiency",
+  "tool": "perplexity_search",
+  "result": {
+    "summary": "Programmatic tool calling in Anthropic's 2025 approach allows developers to orchestrate multiple tool calls in a single code block, dramatically reducing inference passes and improving efficiency.",
+    "key_findings": [
+      "Traditional sequential tool calling requires a full model inference pass for each tool invocation",
+      "Advanced approach: orchestrate 20+ tool calls in a single code block, eliminating 19+ inference passes",
+      "Performance improvements: knowledge retrieval improved from 25.6% to 28.5%, GIA benchmarks improved from 46.5% to 51.2%",
+      "API handles tool execution without returning to model between each call",
+      "Eliminates overhead of manually parsing results, comparing values, and synthesizing conclusions through natural language processing"
+    ],
+    "efficiency_benefits": [
+      "Fewer inference passes - batch tool calls in single code block instead of sequential execution",
+      "Improved accuracy - explicit orchestration logic reduces errors vs juggling multiple tool results through NLP",
+      "Faster execution - eliminates overhead of model inference cycles between tool calls"
+    ],
+    "sources": [
+      "https://www.anthropic.com/engineering/advanced-tool-use"
+    ]
+  }
+}

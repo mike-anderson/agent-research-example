@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-02-12",
+  "query": "Programmatic tool calling technical example showing inference pass reduction with code examples",
+  "tool": "perplexity_reason",
+  "result": {
+    "summary": "Programmatic tool calling allows Claude to write a Python script that orchestrates an entire workflow, with the script running in a sandboxed Code Execution tool. Tool results are processed by the script rather than consumed by the model, reducing execution from 20+ inference passes to 1-2 passes.",
+    "sequential_approach_problems": [
+      "Each tool call requires a full model inference pass",
+      "Claude must 'eyeball' data to extract relevant information after each result",
+      "Claude must reason about how pieces fit together through natural language processing",
+      "Five tool workflow = five inference passes plus Claude parsing each result",
+      "Process is both slow and error-prone"
+    ],
+    "programmatic_approach_benefits": [
+      "Claude writes Python script that orchestrates entire workflow once",
+      "Script runs in Code Execution tool (sandboxed environment)",
+      "Script pauses when it needs results from tools",
+      "Tool results processed by script rather than consumed by model",
+      "Script continues executing, Claude only sees final output",
+      "Reduces execution to approximately 1-2 inference passes instead of 20+"
+    ],
+    "code_example_structure": {
+      "batch_1": "Independent parallel operations (get_user_profile, check_account_status, get_billing_info)",
+      "batch_2": "Operations dependent on Batch 1 (list_orders, get_preferences using user_id from Batch 1)",
+      "batch_3": "Parallel operations using previous results (batch_get_orders, check_shipments)",
+      "continuation": "20+ calls orchestrated in script (loyalty_points, support_tickets, etc.)",
+      "final_synthesis": "Single output structure sent to Claude instead of each intermediate result"
+    },
+    "available_metrics": [
+      "Tool use examples improved accuracy from 72% to 90% on complex parameter handling"
+    ],
+    "missing_metrics": [
+      "Note: Specific 25.6% to 28.5% knowledge retrieval improvement not found in search results",
+      "Note: Specific 46.5% to 51.2% GIA benchmark improvement not found in search results",
+      "These metrics likely exist in Anthropic's advanced tool use documentation but weren't captured in this search"
+    ],
+    "sources": [
+      "https://www.anthropic.com/engineering/advanced-tool-use"
+    ]
+  }
+}

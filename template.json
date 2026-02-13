@@ -1,0 +1,14 @@
+{
+  "name": "research-default",
+  "displayName": "Research Default",
+  "description": "General-purpose research template with Perplexity and Firecrawl integration",
+  "version": "1.0.0",
+  "minWorkerVersion": "1.0.0",
+  "structure": {
+    "workDir": "dossier",
+    "researchSources": "dossier/research/sources",
+    "researchNotes": "dossier/research/notes",
+    "outputReports": "dossier/output/reports",
+    "outputData": "dossier/output/data"
+  }
+}

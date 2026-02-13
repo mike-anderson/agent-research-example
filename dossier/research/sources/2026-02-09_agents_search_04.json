@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "Model Context Protocol MCP Anthropic announcement 2024 2025 what problem does it solve LLM tool integration standardization",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "MCP introduced by Anthropic November 2024 as open-source standard",
+    "Solves 'MxN problem' - integrating M LLMs with N tools/data sources",
+    "Before MCP: 5 LLMs × 5 tools = 25 custom integrations",
+    "After MCP: M+N approach reduces to 5+5 = 10 implementations",
+    "Client-server architecture with JSON-RPC messaging",
+    "SDKs in Python, TypeScript, C#, Java",
+    "December 2025: Donated to Agentic AI Foundation (AAIF) under Linux Foundation",
+    "Rapid adoption by OpenAI, Google DeepMind, Microsoft",
+    "Replaces fragmented vendor-specific connectors with universal standard"
+  ],
+  "sources": [
+    "https://shellypalmer.com/2024/11/anthropic-introduces-model-context-protocol-mcp-to-simplify-ai-integrations/",
+    "https://www.infoq.com/news/2024/12/anthropic-model-context-protocol/",
+    "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+    "https://raygun.com/blog/announcing-mcp/",
+    "https://www.anthropic.com/news/model-context-protocol",
+    "https://developer.microsoft.com/blog/microsoft-partners-with-anthropic-to-create-official-c-sdk-for-model-context-protocol",
+    "https://www.verdantix.com/client-portal/blog/mcp-and-the-future-of-llms-a-new-standard-for-enterprise-saas-integration",
+    "https://www.youtube.com/watch?v=CQywdSdi5iA",
+    "https://www.anthropic.com/engineering/code-execution-with-mcp"
+  ],
+  "notes": "MCP is very recent (Nov 2024) and already donated to Linux Foundation (Dec 2025). This is THE standardization story for 2024-2026."
+}

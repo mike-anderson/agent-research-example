@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-02-09",
+  "query": "Anthropic Cowork launch date announcement 2025 2026 Claude delegating tasks AI collaboration feature",
+  "tool": "perplexity_search",
+  "key_findings": [
+    "Claude Cowork announced January 12, 2026 as research preview for Claude Max subscribers (macOS app)",
+    "Powered by Claude Opus 4.5 (released November 2025)",
+    "Built in ~10 days by four engineers using Claude Code",
+    "Enables autonomous multi-step tasks: file organization, document creation, spreadsheet generation",
+    "Access expansion: Pro users (Jan 16), Team/Enterprise (Jan 23, 2026)",
+    "Sub-agent coordination for parallel tasks",
+    "Agent Skills for file formats (XLSX, PDF)",
+    "Browser access via Chrome",
+    "Limitations: macOS-only, no memory between sessions, no Projects integration",
+    "Security concerns: prompt injection vulnerabilities via Files API (disclosed Oct 2025)"
+  ],
+  "sources": [
+    "https://letsdatascience.com/blog/anthropic-launches-claude-cowork-the-agent-that-lives-on-your-desktop",
+    "https://www.siliconrepublic.com/machines/anthropic-cowork-claude-code-for-non-coding-work",
+    "https://www.infoq.com/news/2026/01/claude-cowork/",
+    "https://www.leanware.co/insights/claude-cowork-ai-productivity",
+    "https://gaiinsights.substack.com/p/the-claude-code-and-cowork-moment",
+    "https://www.anthropic.com/news",
+    "https://claude.com/blog/cowork-research-preview",
+    "https://www.anthropic.com/events"
+  ],
+  "notes": "Cowork is VERY recent (Jan 12, 2026) and represents Anthropic's vision for AI-as-colleague delegation. Built with Claude Code in 10 days - meta example of agents building agents."
+}

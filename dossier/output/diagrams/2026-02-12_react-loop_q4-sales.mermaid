@@ -1,0 +1,41 @@
+flowchart LR
+    start([Start])
+
+    t1["THOUGHT<br/>I need Q4 sales data"]
+    a1["ACTION<br/>Query database"]
+    o1["OBSERVATION<br/>50,000 records"]
+
+    t2["THOUGHT<br/>Missing region values"]
+
+    a2a["ACTION<br/>Clean data"]
+    o2a["OBSERVATION<br/>95% complete"]
+
+    a2b["ACTION<br/>Analyze APAC"]
+    o2b["OBSERVATION<br/>+23% growth"]
+
+    a2c["ACTION<br/>Analyze EMEA"]
+    o2c["OBSERVATION<br/>-5% decline"]
+
+    merge2(( ))
+
+    t3["THOUGHT<br/>Generate report"]
+    a3["ACTION<br/>Compile results"]
+    o3["OBSERVATION<br/>Report complete"]
+
+    finish([End])
+
+    start --> t1 --> a1 --> o1 --> t2
+
+    t2 --> a2a --> o2a --> merge2
+    t2 --> a2b --> o2b --> merge2
+    t2 --> a2c --> o2c --> merge2
+
+    merge2 --> t3 --> a3 --> o3 --> finish
+
+    classDef thought fill:#E3F2FD,stroke:#1976D2,stroke-width:2px
+    classDef action fill:#FFF3E0,stroke:#F57C00,stroke-width:2px
+    classDef observation fill:#E8F5E9,stroke:#388E3C,stroke-width:2px
+
+    class t1,t2,t3 thought
+    class a1,a2a,a2b,a2c,a3 action
+    class o1,o2a,o2b,o2c,o3 observation

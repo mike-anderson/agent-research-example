@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-02-12",
+  "query": "How do Claude Agent Skills and MCP work together in practice - architecture and integration patterns",
+  "tool": "perplexity_reason",
+  "result": {
+    "summary": "Agents can use both Skills and MCP simultaneously in a complementary architecture where Skills provide procedural knowledge and MCP provides connectivity to external services",
+    "key_findings": {
+      "integration_patterns": [
+        "Pattern 1: Skills as MCP Orchestrators - Skills contain workflow logic that orchestrates calls to multiple MCP servers",
+        "Pattern 2: Skills for MCP Configuration - Skills teach Claude organization standards for using MCP tools",
+        "Pattern 3: Hybrid Skills with Embedded MCP Calls - Skills contain code that directly makes MCP server calls"
+      ],
+      "architectural_relationship": {
+        "skills_can_invoke_mcp": "YES - Skills actively orchestrate MCP server calls within workflows",
+        "mcp_wrapped_as_skills": "NO - Architecturally inefficient, negates progressive disclosure benefits",
+        "combined_value": "MCP provides access to tools and data, Skills provide instructions on how to use them effectively"
+      },
+      "context_management": {
+        "skills_progressive": "30-50 tokens metadata + 2-4k tokens instructions (on-demand) + supporting files (as needed)",
+        "mcp_full_schema": "~72k tokens for 50+ tools loaded simultaneously",
+        "optimization": "Skills serve as intelligent routers, filtering requests to relevant MCP servers and reducing functional token load"
+      },
+      "workflow_example": [
+        "User request triggers Skill metadata scan",
+        "Claude loads relevant Skill instructions (~2-4k tokens on-demand)",
+        "Skill logic identifies required external data or actions",
+        "Skill invokes MCP tool calls with appropriate parameters",
+        "MCP server executes and returns structured response",
+        "Skill continues processing with returned data"
+      ]
+    },
+    "sources": [
+      "https://dev.to/jimquote/claude-skills-vs-mcp-complete-guide-to-token-efficient-ai-agent-architecture-4mkf",
+      "https://subramanya.ai/2025/10/30/claude-skills-vs-mcp-a-tale-of-two-ai-customization-philosophies/",
+      "https://mcpmarket.com/tools/skills/skill-integration",
+      "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf",
+      "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "https://github.com/K-Dense-AI/claude-skills-mcp/blob/main/docs/architecture.md",
+      "https://leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive/"
+    ]
+  }
+}

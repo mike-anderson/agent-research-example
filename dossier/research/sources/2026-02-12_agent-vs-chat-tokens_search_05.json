@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-02-12",
+  "topic": "Agentic AI token overhead case studies",
+  "query": "specific case studies agentic AI token overhead examples companies measuring agent vs chat efficiency",
+  "tool": "perplexity_search",
+  "results": {
+    "summary": "Agentic AI incurs significantly higher token overhead than simple chat systems, often 5-50x more tokens per task due to iterative reasoning, tool-calling, loops, retries, and multi-agent coordination.",
+    "key_findings": [
+      "High-performing agents on benchmarks like SWE-Bench, GAIA, and Galileo's Agent Leaderboard v2 consume 10-50x more tokens for complex tasks via reasoning loops",
+      "Tool-enabled agents use 5-20x more tokens compared to basic chains",
+      "Daily enterprise scale: 50,000 requests at 6,000 tokens each ($10/M tokens) yields $9,000-$10,000 monthly inference cost",
+      "Multi-turn customer support sessions track average cost per session based on token usage",
+      "40% of projects fail from unmeasured overhead"
+    ],
+    "efficiency_measurements": {
+      "token_usage": "5-20x higher (loops/retries); 10-50x for high-performers",
+      "cost_drivers": "Inference + RAG + infrastructure; unpredictable spikes",
+      "mitigations": "Context trimming, caching, prompt compression, hybrid rules"
+    },
+    "sources": [
+      "https://ittech-pulse.com/our-tech-insights/the-hidden-cost-of-ai-agents-token-spend-latency-and-infrastructure-trade-offs/",
+      "https://galileo.ai/blog/hidden-cost-of-agentic-ai",
+      "https://cloudelligent.com/blog/agentic-ai-cost-liabilities/",
+      "https://www.moveworks.com/us/en/resources/blog/agentic-ai-examples-use-cases",
+      "https://kodexolabs.com/agentic-ai-use-cases/",
+      "https://boomi.com/blog/10-agentic-ai-use-cases/",
+      "https://hypersense-software.com/solutions/ai-use-cases",
+      "https://arxiv.org/html/2511.14478v2",
+      "https://www.exabeam.com/explainers/ai-cyber-security/agentic-ai-how-it-works-and-7-real-world-use-cases/"
+    ]
+  }
+}
